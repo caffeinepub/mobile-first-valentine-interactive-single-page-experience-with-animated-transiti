@@ -1,0 +1,42 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-end-of-experience-state-after-screen-3-completes-to-display-a-solid-black-screen-not-white-pink-blank-and-keep-it-black-indefinitely-no-fade-back-to-any-other-color",
+      "featureTitle": "Update the end-of-experience state (after Screen 3 completes) to display a solid black screen (not white/pink/blank) and keep it black indefinitely (no fade back to any other color).",
+      "files": [
+        "frontend/src/valentine/ValentineExperience.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-adjust-the-screen-3-completion-sequence-so-that-after-the-proposal-animation-and-final-text-all-four-uploaded-photos-are-visibly-drifting-on-screen-before-the-experience-fades-out-to-solid-black",
+      "featureTitle": "Adjust the Screen 3 completion sequence so that, after the proposal animation and final text, all four uploaded photos are visibly drifting on-screen before the experience fades out to solid black.",
+      "files": [
+        "frontend/src/valentine/components/DriftingPhotoBackground.tsx",
+        "frontend/src/valentine/screens/Screen3Proposal.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-20"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

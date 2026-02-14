@@ -1,0 +1,16 @@
+{
+  "frontend/src/App.tsx": "Root application component that renders the ValentineExperience single-page interactive flow.",
+  "frontend/src/valentine/ValentineExperience.tsx": "Main state machine controller managing screen transitions (Screen1→Screen2→Screen3→End) with heart-flow transition animations, photo asset preloading, and a permanent solid black end state.",
+  "frontend/src/valentine/screens/Screen1Opening.tsx": "Opening screen with drifting photo background, flowing hearts overlay, animated teddies, heading \"Will you be my Valentine Reem?\", and Yes/No buttons with cumulative scaling behavior.",
+  "frontend/src/valentine/screens/Screen2Message.tsx": "Second screen displaying drifting photo background, flowing hearts overlay, bouquet and rose with gentle sway animation, the exact love message text, and \"Accept Proposal\" button (decorative flowers section removed).",
+  "frontend/src/valentine/screens/Screen3Proposal.tsx": "Final screen with drifting photo background, flowing hearts overlay, teddy proposal animation, displays \"See you soon darling\" and \"I love you…\", then emphasizes drifting photos before fading to solid black via an in-screen overlay.",
+  "frontend/src/valentine/components/TeddyProposalAnimation.tsx": "2D sprite-based animation player that cycles through 16 frames of the teddy proposal sequence from the sprite sheet.",
+  "frontend/src/valentine/components/ScreenTransitionLayer.tsx": "Transition overlay component that displays 30 flowing hearts during screen transitions, replacing the previous photo-based transition animation.",
+  "frontend/src/valentine/components/PhotoTransitionOverlay.tsx": "Reusable photo overlay component with animated entrance/exit for transition effects.",
+  "frontend/src/index.css": "Global styles defining Valentine-themed OKLCH color palette, custom animations (drift-photo, flow-heart, transition-heart-flow, transition-fade, float-teddy, glow-pulse, gentle-sway, fade-in, fade-to-blank), typography, and shadow utilities optimized for GPU performance.",
+  "frontend/tailwind.config.js": "Extended Tailwind configuration with Valentine color tokens, custom animations (drift-photo, flow-heart, transition-heart-flow, transition-fade, float-teddy, gentle-sway, fade-to-blank), rounded border radii, and Valentine-specific shadow utilities.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as no backend queries are required for this client-side Valentine experience.",
+  "frontend/src/valentine/hooks/usePreloadImages.ts": "Custom React hook that preloads a list of image URLs into the browser cache and returns a boolean indicating when all images have loaded.",
+  "frontend/src/valentine/components/DriftingPhotoBackground.tsx": "Background component that renders 16 small copies of the four transition photos with pseudo-random positions and continuous drifting animation; supports an 'emphasized' prop to increase opacity during the Screen 3 drift phase.",
+  "frontend/src/valentine/components/HeartFlowOverlay.tsx": "Overlay component that renders 20 continuously flowing pink and red hearts that drift from bottom to top across the screen."
+}

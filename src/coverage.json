@@ -1,0 +1,52 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-14T17:43:15.608Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 2,
+    "implemented": 2,
+    "items": [
+      {
+        "id": "REQ-19",
+        "summary": "Update the end-of-experience state (after Screen 3 completes) to display a solid black screen (not white/pink/blank) and keep it black indefinitely (no fade back to any other color).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/valentine/ValentineExperience.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/valentine/ValentineExperience.tsx"
+        ]
+      },
+      {
+        "id": "REQ-20",
+        "summary": "Adjust the Screen 3 completion sequence so that, after the proposal animation and final text, all four uploaded photos are visibly drifting on-screen before the experience fades out to solid black.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/valentine/screens/Screen3Proposal.tsx",
+          "frontend/src/valentine/components/DriftingPhotoBackground.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/valentine/screens/Screen3Proposal.tsx",
+          "frontend/src/valentine/components/DriftingPhotoBackground.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/valentine/ValentineExperience.tsx",
+    "frontend/src/valentine/components/DriftingPhotoBackground.tsx",
+    "frontend/src/valentine/screens/Screen3Proposal.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

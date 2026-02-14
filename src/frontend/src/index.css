@@ -1,0 +1,287 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 1.5rem;
+        
+        /* Valentine Pink/Red Palette */
+        --valentine-pink: 0.95 0.08 10;
+        --valentine-light: 0.97 0.05 15;
+        --valentine-rose: 0.65 0.18 5;
+        --valentine-deep: 0.45 0.15 355;
+        --valentine-accent: 0.75 0.20 350;
+        
+        /* Base colors adjusted for Valentine theme */
+        --background: 0.98 0.03 10;
+        --foreground: 0.25 0.05 355;
+        --card: 1 0 0;
+        --card-foreground: 0.25 0.05 355;
+        --popover: 1 0 0;
+        --popover-foreground: 0.25 0.05 355;
+        --primary: 0.65 0.18 5;
+        --primary-foreground: 0.98 0 0;
+        --secondary: 0.95 0.08 10;
+        --secondary-foreground: 0.45 0.15 355;
+        --muted: 0.97 0.05 15;
+        --muted-foreground: 0.55 0.10 355;
+        --accent: 0.75 0.20 350;
+        --accent-foreground: 0.98 0 0;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        --border: 0.90 0.05 10;
+        --input: 0.90 0.05 10;
+        --ring: 0.65 0.18 5;
+    }
+
+    .dark {
+        --valentine-pink: 0.35 0.12 10;
+        --valentine-light: 0.40 0.10 15;
+        --valentine-rose: 0.55 0.20 5;
+        --valentine-deep: 0.30 0.15 355;
+        --valentine-accent: 0.60 0.22 350;
+        
+        --background: 0.20 0.05 355;
+        --foreground: 0.95 0.03 10;
+        --card: 0.25 0.05 355;
+        --card-foreground: 0.95 0.03 10;
+        --popover: 0.25 0.05 355;
+        --popover-foreground: 0.95 0.03 10;
+        --primary: 0.65 0.18 5;
+        --primary-foreground: 0.98 0 0;
+        --secondary: 0.35 0.12 10;
+        --secondary-foreground: 0.95 0.03 10;
+        --muted: 0.30 0.10 355;
+        --muted-foreground: 0.65 0.10 10;
+        --accent: 0.60 0.22 350;
+        --accent-foreground: 0.98 0 0;
+        --border: 0.30 0.08 355;
+        --input: 0.30 0.08 355;
+        --ring: 0.55 0.20 5;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+}
+
+@layer utilities {
+    /* Valentine Color Utilities */
+    .bg-valentine-pink {
+        background-color: oklch(var(--valentine-pink));
+    }
+    
+    .bg-valentine-light {
+        background-color: oklch(var(--valentine-light));
+    }
+    
+    .bg-valentine-rose {
+        background-color: oklch(var(--valentine-rose));
+    }
+    
+    .bg-valentine-deep {
+        background-color: oklch(var(--valentine-deep));
+    }
+    
+    .text-valentine-pink {
+        color: oklch(var(--valentine-pink));
+    }
+    
+    .text-valentine-rose {
+        color: oklch(var(--valentine-rose));
+    }
+    
+    .text-valentine-deep {
+        color: oklch(var(--valentine-deep));
+    }
+    
+    .border-valentine-rose {
+        border-color: oklch(var(--valentine-rose));
+    }
+
+    /* Valentine Typography */
+    .font-valentine {
+        font-family: 'Georgia', 'Times New Roman', serif;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+    }
+    
+    .font-message {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        font-weight: 400;
+        line-height: 1.7;
+    }
+
+    /* Valentine Shadows */
+    .shadow-valentine {
+        box-shadow: 0 8px 32px oklch(var(--valentine-rose) / 0.25),
+                    0 4px 16px oklch(var(--valentine-pink) / 0.15);
+    }
+    
+    .shadow-valentine-strong {
+        box-shadow: 0 12px 48px oklch(var(--valentine-rose) / 0.35),
+                    0 6px 24px oklch(var(--valentine-pink) / 0.25);
+    }
+
+    /* Animations */
+    @keyframes drift-photo {
+        0% {
+            transform: translate3d(0, 0, 0) rotate(0deg);
+        }
+        25% {
+            transform: translate3d(10px, -15px, 0) rotate(2deg);
+        }
+        50% {
+            transform: translate3d(-5px, -25px, 0) rotate(-1deg);
+        }
+        75% {
+            transform: translate3d(-15px, -10px, 0) rotate(1deg);
+        }
+        100% {
+            transform: translate3d(0, 0, 0) rotate(0deg);
+        }
+    }
+    
+    @keyframes flow-heart {
+        0% {
+            transform: translate3d(0, 100vh, 0) rotate(0deg);
+            opacity: 0;
+        }
+        10% {
+            opacity: 0.4;
+        }
+        90% {
+            opacity: 0.4;
+        }
+        100% {
+            transform: translate3d(20px, -100vh, 0) rotate(360deg);
+            opacity: 0;
+        }
+    }
+    
+    @keyframes transition-heart-flow {
+        0% {
+            transform: translate3d(-50px, 100vh, 0) scale(0.8) rotate(0deg);
+            opacity: 0;
+        }
+        20% {
+            opacity: 0.8;
+        }
+        80% {
+            opacity: 0.8;
+        }
+        100% {
+            transform: translate3d(50px, -100vh, 0) scale(1.2) rotate(360deg);
+            opacity: 0;
+        }
+    }
+    
+    @keyframes transition-fade {
+        0% {
+            opacity: 0;
+        }
+        10% {
+            opacity: 1;
+        }
+        90% {
+            opacity: 1;
+        }
+        100% {
+            opacity: 0;
+        }
+    }
+    
+    @keyframes float-teddy {
+        0%, 100% {
+            transform: translateY(0) rotate(-5deg);
+        }
+        50% {
+            transform: translateY(-15px) rotate(5deg);
+        }
+    }
+    
+    @keyframes glow-pulse {
+        0%, 100% {
+            opacity: 0.2;
+            filter: blur(0px);
+        }
+        50% {
+            opacity: 0.4;
+            filter: blur(2px);
+        }
+    }
+    
+    @keyframes gentle-sway {
+        0%, 100% {
+            transform: rotate(-2deg) translateY(0);
+        }
+        50% {
+            transform: rotate(2deg) translateY(-5px);
+        }
+    }
+    
+    @keyframes fade-in {
+        from {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    @keyframes fade-to-blank {
+        0% {
+            opacity: 1;
+        }
+        100% {
+            opacity: 0;
+        }
+    }
+
+    .animate-drift-photo {
+        animation: drift-photo 20s ease-in-out infinite;
+        will-change: transform;
+    }
+    
+    .animate-flow-heart {
+        animation: flow-heart 10s linear infinite;
+        will-change: transform;
+    }
+    
+    .animate-transition-heart-flow {
+        animation: transition-heart-flow 1.5s ease-in-out forwards;
+        will-change: transform;
+    }
+    
+    .animate-transition-fade {
+        animation: transition-fade 1.5s ease-in-out forwards;
+    }
+    
+    .animate-float-teddy {
+        animation: float-teddy 5s ease-in-out infinite;
+    }
+    
+    .animate-glow-pulse {
+        animation: glow-pulse 3s ease-in-out infinite;
+    }
+    
+    .animate-gentle-sway {
+        animation: gentle-sway 3s ease-in-out infinite;
+    }
+    
+    .animate-fade-in {
+        animation: fade-in 0.8s ease-out forwards;
+    }
+    
+    .animate-fade-to-blank {
+        animation: fade-to-blank 3s ease-in-out 2s forwards;
+    }
+}

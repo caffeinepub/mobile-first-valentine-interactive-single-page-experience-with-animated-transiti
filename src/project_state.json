@@ -1,0 +1,252 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 11,
+  "summary": "Mobile-first Valentine-themed romantic interactive single-page website with 3 screens, touch-friendly UI, dynamic Yes/No behavior, softly drifting heart + photo background elements on every screen, custom non-photo transitions, and a custom 2D teddy-bear proposal animation ending with drifting all four photos then fade to solid black.",
+  "architectural_notes": [
+    "Single-page experience with animated screen transitions (no separate routes).",
+    "Teddy proposal sequence will be a custom-made cute 2D animation/video created as part of the project.",
+    "Mobile-first UI: responsive layout and touch-friendly controls with smooth animations.",
+    "Add global typographic theme: bubbly rounded font family applied consistently across screens/buttons.",
+    "Include a bundled local background music track as a static frontend asset (no backend serving).",
+    "Do not use user photos in transitions; transitions should be fast-loading custom animations (non-photo).",
+    "Use the 4 uploaded photos as subtle, low-opacity, repeated small background elements on every screen with soft drifting motion.",
+    "Replace previous flower visuals with softly drifting pink/red hearts layered over the photo background (but behind main UI).",
+    "End sequence change: show drifting of all 4 uploaded photos before the final fade, and fade to solid black (not white/blank)."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-implement-a-mobile-first-single-page-3-screen-flow-no-separate-routes-with-smooth-animated-transitions-between-screens-and-a-final-fade-to-blank-at-the-end",
+      "title": "Implement a mobile-first, single-page, 3-screen flow (no separate routes) with smooth animated transitions between screens and a final fade-to-blank at the end.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-screen-1-opening-screen-with-a-soft-pink-gradient-background-cute-animated-glowing-hearts-subtle-floating-teddy-bears-around-the-screen-and-a-large-centered-heading-exactly-will-you-be-my-valentine-reem-plus-two-touch-friendly-buttons-yes-and-no",
+      "title": "Build Screen 1 (Opening Screen) with: a soft pink gradient background; cute animated glowing hearts; subtle floating teddy bears around the screen; and a large centered heading exactly: “Will you be my Valentine Reem?” plus two touch-friendly buttons: “Yes” and “No”.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-screen-1-button-interaction-behavior-each-time-the-user-presses-no-the-no-button-shrinks-slightly-and-the-yes-button-grows-slightly-cumulatively-when-the-user-presses-yes-transition-to-screen-2-with-a-smooth-fade-animation",
+      "title": "Implement the Screen 1 button interaction behavior: each time the user presses “No”, the “No” button shrinks slightly and the “Yes” button grows slightly (cumulatively). When the user presses “Yes”, transition to Screen 2 with a smooth fade animation.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-screen-2-with-a-centered-bouquet-of-flowers-and-a-rose-that-gently-sway-soft-loop-animation-under-it-render-this-exact-message-text-i-ve-always-loved-you-as-my-wife-and-i-want-you-to-be-my-valentine-i-know-it-s-not-enough-but-that-s-the-least-i-could-do-also-sorry-for-delaying-the-valentines-and-teasing-you-i-m-your-husband-anyway-then-show-decorative-flowers-and-a-button-labeled-exactly-accept-proposal",
+      "title": "Build Screen 2 with a centered bouquet of flowers and a rose that gently sway (soft loop animation). Under it, render this exact message text: “I've always loved you as my wife and I want you to be my valentine. I know it's not enough but that's the least I could do. Also sorry for delaying the valentines and teasing you. I'm your husband anyway.” Then show decorative flowers and a button labeled exactly “Accept Proposal”.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-screen-3-when-accept-proposal-is-pressed-play-a-custom-cute-soft-2d-animated-sequence-showing-a-male-teddy-bear-proposing-to-a-female-teddy-bear-after-the-animation-ends-display-the-text-lines-exactly-see-you-soon-darling-and-i-love-you-then-slowly-fade-to-a-blank-screen",
+      "title": "Build Screen 3: when “Accept Proposal” is pressed, play a custom cute, soft 2D animated sequence showing a male teddy bear proposing to a female teddy bear. After the animation ends, display the text lines exactly: “See you soon darling” and “I love you…” then slowly fade to a blank screen.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-use-all-four-user-uploaded-photos-as-transition-overlays-each-transition-uses-a-different-photo-that-passes-by-cutely-animated-overlay-and-is-displayed-inside-a-pink-rounded-frame-with-cute-edits-e-g-hearts-sparkles-use-the-photos-only-in-transitions-not-necessarily-on-the-static-screens",
+      "title": "Use all four user-uploaded photos as transition overlays: each transition uses a different photo that ‘passes by cutely’ (animated overlay) and is displayed inside a pink rounded frame with cute edits (e.g., hearts/sparkles). Use the photos only in transitions (not necessarily on the static screens).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-include-all-required-valentine-themed-art-assets-hearts-teddy-bear-decorations-bouquet-rose-decorative-flowers-and-any-2d-animation-elements-as-local-static-assets-and-render-them-from-the-frontend-no-backend-image-serving",
+      "title": "Generate and include all required Valentine-themed art assets (hearts, teddy bear decorations, bouquet/rose, decorative flowers, and any 2D animation elements) as local static assets, and render them from the frontend (no backend image serving).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-coherent-soft-cute-valentine-visual-theme-across-all-screens-pink-red-palette-rounded-shapes-gentle-shadows-playful-typography-ensuring-consistent-spacing-component-styling-and-animation-timing",
+      "title": "Apply a coherent, soft, cute Valentine visual theme across all screens (pink/red palette, rounded shapes, gentle shadows, playful typography), ensuring consistent spacing, component styling, and animation timing.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-bubbly-rounded-cute-font-style-across-the-entire-valentine-experience-headings-body-text-and-buttons-replacing-the-current-serif-inter-based-look-while-keeping-all-existing-user-facing-text-content-unchanged",
+      "title": "Apply a bubbly, rounded “cute” font style across the entire Valentine experience (headings, body text, and buttons), replacing the current serif/Inter-based look while keeping all existing user-facing text content unchanged.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-transition-animation-centered-pass-by-photo-box-with-a-full-screen-curtain-style-photo-wipe-that-visibly-covers-the-screen-then-reveals-the-next-screen-after-the-wipe-completes",
+      "title": "Replace the current transition animation (centered “pass-by” photo box) with a full-screen curtain-style photo wipe that visibly covers the screen, then reveals the next screen after the wipe completes.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-use-the-provided-framed-transition-photos-for-each-transition-ensuring-the-correct-photo-is-shown-per-transition-and-that-all-4-photos-are-used-somewhere-in-the-overall-transition-sequence",
+      "title": "Use the provided framed transition photos for each transition, ensuring the correct photo is shown per transition and that all 4 photos are used somewhere in the overall transition sequence.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-sweet-minimal-cute-background-music-track-as-a-local-static-asset-and-play-it-during-the-experience-with-a-user-gesture-compliant-start-e-g-start-on-first-user-interaction-such-as-the-first-button-press",
+      "title": "Add a sweet, minimal, cute background music track as a local static asset and play it during the experience with a user-gesture-compliant start (e.g., start on first user interaction such as the first button press).",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-end-of-the-experience-still-fades-to-a-blank-screen-after-screen-3-completes-without-adding-new-screens-or-routes",
+      "title": "Ensure the end of the experience still fades to a blank screen after Screen 3 completes, without adding new screens or routes.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-any-use-of-user-photos-during-screen-to-screen-transitions-and-replace-the-current-transition-overlay-wipe-with-a-fast-custom-transition-animation-composed-of-flowing-drifting-pink-and-red-hearts-no-photos-used-in-transitions",
+      "title": "Remove any use of user photos during screen-to-screen transitions and replace the current transition overlay/wipe with a fast, custom transition animation composed of flowing/drifting pink and red hearts (no photos used in transitions).",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-same-four-user-uploaded-photos-that-were-previously-used-in-transitions-as-small-low-opacity-multiple-copy-background-elements-on-every-screen-screen-1-screen-2-screen-3-randomly-spread-across-the-screen-and-softly-drifting-the-photos-must-appear-behind-the-heart-flow-effect-and-behind-the-main-ui-content",
+      "title": "Add the same four user-uploaded photos that were previously used in transitions as small, low-opacity, multiple-copy background elements on every screen (Screen 1, Screen 2, Screen 3), randomly spread across the screen and softly drifting; the photos must appear behind the heart-flow effect and behind the main UI content.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-previous-flower-decoration-elements-animations-from-the-screens-while-keeping-the-required-bouquet-rose-section-on-screen-2-intact-so-the-experience-does-not-look-dry-and-instead-uses-the-new-hearts-flow-photo-background-styling-consistently-across-all-screens",
+      "title": "Remove the previous flower decoration elements/animations from the screens (while keeping the required bouquet/rose section on Screen 2 intact) so the experience does not look \"dry\" and instead uses the new hearts-flow + photo background styling consistently across all screens.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-improve-perceived-loading-performance-for-the-new-background-photos-and-effects-by-ensuring-the-four-photos-are-preloaded-early-and-the-heart-drift-animations-do-not-cause-noticeable-jank-on-mobile-sized-viewports",
+      "title": "Improve perceived loading/performance for the new background photos and effects by ensuring the four photos are preloaded early and the heart + drift animations do not cause noticeable jank on mobile-sized viewports.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-end-of-experience-state-after-screen-3-completes-to-display-a-solid-black-screen-not-white-pink-blank-and-keep-it-black-indefinitely-no-fade-back-to-any-other-color",
+      "title": "Update the end-of-experience state (after Screen 3 completes) to display a solid black screen (not white/pink/blank) and keep it black indefinitely (no fade back to any other color).",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-adjust-the-screen-3-completion-sequence-so-that-after-the-proposal-animation-and-final-text-all-four-uploaded-photos-are-visibly-drifting-on-screen-before-the-experience-fades-out-to-solid-black",
+      "title": "Adjust the Screen 3 completion sequence so that, after the proposal animation and final text, all four uploaded photos are visibly drifting on-screen before the experience fades out to solid black.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build opening screen with pink gradient, animated hearts, floating teddy bears, and heading “Will you be my Valentine Reem?” with Yes/No buttons",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Implement No button behavior: No shrinks and Yes grows on each No press; on Yes press, smooth fade transition to next screen",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Build second screen with bouquet/rose gentle sway animation, exact love message text, decorative flowers, and “Accept Proposal” button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Build third screen: on “Accept Proposal”, play custom cute 2D animation/video of male teddy proposing to female teddy, then show final text and fade to blank screen",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Ensure mobile optimization: touch-friendly buttons, responsive layout, smooth performance for animations",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Apply bubbly, rounded “cute” fonts across the experience (headings, body text, buttons)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Add sweet, minimal, cute background music track (provided by the project) to play during the experience",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Perform a clean rebuild and redeploy of the existing project exactly as-is (no feature changes), since the user confirms there is no deployment error.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Remove photos from transitions entirely and replace the current photo-wipe with a fast-loading custom transition animation style (no photo usage during transitions)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Use the same 4 user-uploaded photos on every screen as multiple small, randomly spread, low-opacity copies in the background; softly drifting/animated; behind other effects and UI",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Remove existing flower decorations/animations and replace with softly drifting pink/red hearts flowing across the screen (in front of the photo background but behind main UI content)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Update ending: after Screen 3 completes, show all four uploaded photos drifting, then fade out to solid black (instead of blank/white) and remain black",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Mobile-first Valentine interactive single-page experience with animated transitions and photo frames",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

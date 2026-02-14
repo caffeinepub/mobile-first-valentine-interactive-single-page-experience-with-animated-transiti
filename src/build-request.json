@@ -1,0 +1,58 @@
+{
+  "kind": "build_request",
+  "title": "Change final fade-out to solid black and show drifting photos before fade",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-19",
+      "text": "Update the end-of-experience state (after Screen 3 completes) to display a solid black screen (not white/pink/blank) and keep it black indefinitely (no fade back to any other color).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "Just change the end screen to black instead of white",
+          "Fade to solid black."
+        ]
+      },
+      "acceptanceCriteria": [
+        "After Screen 3 calls its completion callback and the flow transitions to the end state, the UI shows a full-viewport solid black screen.",
+        "The end state does not animate to transparency; it remains solid black until the user navigates away/reloads."
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Adjust the Screen 3 completion sequence so that, after the proposal animation and final text, all four uploaded photos are visibly drifting on-screen before the experience fades out to solid black.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "the last screen should end with drifting of all four uploaded pictures.",
+          "drifting puctures should apprear befor ethe screen going black"
+        ]
+      },
+      "acceptanceCriteria": [
+        "During the final moments of Screen 3 (before the fade to black begins), the drifting photo background is visible and includes all four uploaded photos.",
+        "The fade-out transitions to solid black (not to transparent/underlying content), and the photos are no longer visible once the fade completes.",
+        "The Screen 3 sequence order is: proposal animation finishes → final text displays → photos drift visibly → fade to solid black."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/components/ui (read-only).",
+    "Do not edit the immutable hook/bootstrap paths listed in SYSTEM_CONTEXT.",
+    "Keep the app as a single-page flow with no new routes/screens beyond the existing end state."
+  ],
+  "nonGoals": [
+    "No changes to the Screen 1 and Screen 2 content, text, or interaction behavior.",
+    "No backend/canister changes (Motoko actor remains unchanged).",
+    "No changes to the heart-based screen-to-screen transition effect."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
